@@ -1,0 +1,8 @@
+title,type,date_due,completed,interval,completed_dates,date_created,description
+Buy groceries,Task,2026-11-07,False,,,2026-11-11,
+Do laundry,Task,2026-11-13,False,,,2026-11-11,
+Clean room,Task,2026-11-10,False,,,2026-11-11,
+Do homework,Task,2026-11-14,False,,,2026-11-11,
+Walk dog,Task,2026-11-16,False,,,2026-11-11,
+Do dishes,Task,2026-11-17,False,,,2026-11-11,
+Go to the gym,RecurringTask,2026-11-11,False,"7 days, 0:00:00","2026-11-04,2026-10-28,2026-10-20",2026-10-14,
